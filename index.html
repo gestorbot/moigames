@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Zorro y Gallinas - Juego de Estrategia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>🦊 Zorro y Gallinas 🐔</h1>
+        <div class="game-info">
+            <div class="turn-indicator">
+                <span id="current-turn">Turno de las Gallinas</span>
+            </div>
+            <div class="score">
+                <span>Gallinas: <span id="chicken-count">6</span></span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div class="game-status">
+            <div id="game-message">¡Mueve una gallina arrastrándola a un punto vacío adyacente!</div>
+            <button id="restart-btn" onclick="restartGame()">Nuevo Juego</button>
+        </div>
+        <div class="rules">
+            <h3>Cómo Jugar:</h3>
+            <ul>
+                <li>🐔 Gallinas: Arrastra para mover un paso por las líneas. ¡Gana atrapando completamente al zorro!
+                </li>
+                <li>🦊 Zorro: Se mueve automáticamente desde posición aleatoria. ¡Gana si las gallinas bajan de 4 o las
+                    elimina a todas!</li>
+            </ul>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
